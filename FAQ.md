@@ -881,7 +881,7 @@ Also, by request, we have created a `#mininet` IRC channel for additional Minine
 
 ### Can I turn on SSL for Open vSwitch?
 
-Yes, Open vSwitch and ovs-controller both support SSL.  It isn't turned on by default in Mininet.  For an example, look [here] (SSL-on-Open-vSwitch-and-ovs-controller).
+Yes, Open vSwitch and ovs-controller both support SSL.  It isn't turned on by default in Mininet.  For an example, look [here](https://github.com/mininet/mininet/wiki/SSL-on-Open-vSwitch-and-ovs-controller).
 
 ***
 <a name="unbuffered-python"/>
