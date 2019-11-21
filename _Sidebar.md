@@ -3,8 +3,6 @@
 * [[Sample Workflow | http://mininet.github.com/sample-workflow]]
 * [[Walkthrough | http://mininet.github.com/walkthrough]]
 * [[Overview | http://mininet.github.com/overview]]
-Why the hell is the stuff open for anyone to edit?
-poo poo poo
 ---
 
 * [[Download | http://mininet.github.com/download]]
