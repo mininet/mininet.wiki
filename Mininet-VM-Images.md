@@ -1,0 +1,1 @@
+It doesn't look like there is any functional link to download the images.
