@@ -59,7 +59,7 @@ The Mininet documentation contains a wealth of helpful information including how
 
 #### Books about Mininet and Related Systems
 
-* [Wireless Network Emulation with Mininet-WiFi](https://mininet-wifi.github.io/book/) Ramon dos Reis Fontes  Christian Esteve Rothenberg's book on their [Mininet-WiFi](https://mininet-wifi.github.io) fork of Mininet.
+* [Wireless Network Emulation with Mininet-WiFi](https://mininet-wifi.github.io/book/) Ramon Fontes  and Christian Esteve Rothenberg's book on their [Mininet-WiFi](https://mininet-wifi.github.io) fork of Mininet.
 
 #### UDEMY Training
 
