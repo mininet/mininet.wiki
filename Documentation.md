@@ -57,6 +57,10 @@ The Mininet documentation contains a wealth of helpful information including how
 * [[Mininet 2.0.0 Testing Plan and Projects]]
 * Mininet [[Documentation Plan]]
 
+#### Books about Mininet and Related Systems
+
+[Wireless Network Emulation with Mininet-WiFi](https://mininet-wifi.github.io/book/)Ramon dos Reis Fontes  Christian Esteve Rothenberg's book on [Mininet-WiFi](https://mininet-wifi.github.io). 
+
 #### UDEMY Training
 
 * [Beginners SDN Course](https://www.udemy.com/course/beginners-sdn-course-with-ryu-controller-practical-handson/?referralCode=3C4DD08C0DB3F68704B7) This course covers Basics of Mininet, writing custom topologies, openflow concepts, RYU SDN controller programming.
