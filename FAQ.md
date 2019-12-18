@@ -1036,9 +1036,10 @@ No, because:
 and also learn [[how to do a literature search | http://blizzard.cs.uwaterloo.ca/keshav/home/Papers/data/07/paper-reading.pdf]]
 * It's the job of your advisor/TAs/school/company/self to teach/train you, so make them do their job!
 
+***
 ### Why 'dpctl' or 'ovs-ofctl' failed to send packet to switch(Connection refused?)
 I typed `$ sudo mn -x`, then 
-1. in display window "switch s1(root)" I typed`# dpctl dump-flows tcp:127.0.0.1:6634`.The response is `dpctl: failed to send packet to switch: Connection refused`
+1. In display window "switch s1(root)" I typed`# dpctl dump-flows tcp:127.0.0.1:6634`.The response is `dpctl: failed to send packet to switch: Connection refused`
 2. I typed `$ ovs-ofctl dump-flows tcp:127.0.0.1:6634`.The response is `ovs-oftcl:connecting to tcp:127.0.0.1:6634(Connection refused)`
 
 *I am confused why connection to switch is refused. Looking forward to your answer.Thanks!!!*
