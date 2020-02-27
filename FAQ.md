@@ -815,7 +815,6 @@ If you're running Open vSwitch, or need to open up a listening port on either OV
 
    You can also check the passive listening port in Mininet:
 
-
         mininet> py s1.listenPort
         6654
 
