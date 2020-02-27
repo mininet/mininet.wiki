@@ -817,7 +817,7 @@ If you're running Open vSwitch, or need to open up a listening port on either OV
 
 
         mininet> py s1.listenPort
-        6645
+        6654
 
       
 ***
