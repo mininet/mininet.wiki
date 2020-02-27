@@ -796,11 +796,11 @@ If you're running Open vSwitch, or need to open up a listening port on either OV
 
         net = Mininet( topo=topo, listenPort=6654 )
 
+    Note: In older versions of Mininet, the default listening port base was 6634, not 6654.
     Ports will be allocated sequentially starting with the value you specify.
 
     Note if you want to dump the flows from the reference switch, you will need to have a 
     listening port opened up; then you can use `dpctl`:
-
 
         $ dpctl dump-flows tcp:localhost:6654
 
@@ -808,17 +808,11 @@ If you're running Open vSwitch, or need to open up a listening port on either OV
 
         $ ovs-ofctl dump-flows tcp:127.0.0.1:6654
 
-   If you just run `mn`, the default passive listening port is `6654` for Open vSwitch. You can verify this
-   by typing
-
-        $ sudo ovs-vsctl show | grep ptcp
-
-   You can also check the passive listening port in Mininet:
+   You can also check the passive listening port setting in Mininet:
 
         mininet> py s1.listenPort
         6654
 
-      
 ***
 <a name="traffic"/>
 
