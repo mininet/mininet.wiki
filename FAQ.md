@@ -794,7 +794,7 @@ If you're running Open vSwitch, or need to open up a listening port on either OV
 
 3. If you want to open up a listening port on the switch, you need to specify the base listening port, e.g.
 
-        net = Mininet( topo=topo, listenPort=6634 )
+        net = Mininet( topo=topo, listenPort=6654 )
 
     Ports will be allocated sequentially starting with the value you specify.
 
@@ -802,13 +802,24 @@ If you're running Open vSwitch, or need to open up a listening port on either OV
     listening port opened up; then you can use `dpctl`:
 
 
-        $ dpctl dump-flows tcp:localhost:6634
+        $ dpctl dump-flows tcp:localhost:6654
 
     Note that `ovs-ofctl` doesn't like `localhost`, so you should use 127.0.0.1:
 
-        $ ovs-ofctl dump-flows tcp:127.0.0.1:6634
+        $ ovs-ofctl dump-flows tcp:127.0.0.1:6654
+
+   If you just run `mn`, the default passive listening port is `6654` for Open vSwitch. You can verify this
+   by typing
+
+        $ sudo ovs-vsctl show | grep ptcp
+
+   You can also check the passive listening port in Mininet:
 
 
+        mininet> py s1.listenPort
+        6645
+
+      
 ***
 <a name="traffic"/>
 
@@ -1037,9 +1048,3 @@ and also learn [[how to do a literature search | http://blizzard.cs.uwaterloo.ca
 * It's the job of your advisor/TAs/school/company/self to teach/train you, so make them do their job!
 
 ***
-### Why 'dpctl' or 'ovs-ofctl' failed to send packet to switch(Connection refused?)
-I typed `$ sudo mn -x`, then 
-1. In display window "switch s1(root)" I typed`# dpctl dump-flows tcp:127.0.0.1:6634`.The response is `dpctl: failed to send packet to switch: Connection refused`
-2. I typed `$ ovs-ofctl dump-flows tcp:127.0.0.1:6634`.The response is `ovs-oftcl:connecting to tcp:127.0.0.1:6634(Connection refused)`
-
-*I am confused why connection to switch is refused. Looking forward to your answer.Thanks!!!*
