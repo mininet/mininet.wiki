@@ -808,10 +808,19 @@ If you're running Open vSwitch, or need to open up a listening port on either OV
 
         $ ovs-ofctl dump-flows tcp:127.0.0.1:6654
 
-   You can also check the passive listening port setting in Mininet:
+   You can verify Mininet's passive listening port setting from the CLI:
 
         mininet> py s1.listenPort
         6654
+
+   You can check Open vSwitch's configuration using:
+
+       $ sudo ovs-vsctl show
+
+       Bridge "s1"
+             Controller "ptcp:6654"
+             Controller "tcp:127.0.0.1:6653"
+       ...
 
 ***
 <a name="traffic"/>
