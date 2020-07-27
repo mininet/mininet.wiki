@@ -63,7 +63,7 @@ Before you send a question to `mininet-discuss`, make sure your question isn't a
 
 ### Mailing List
 
-* [How do I **unsubscribe from the mailing list?**](#maillist)
+* [How do I **unsubscribe from the mailing list?**](#unsubscribe)
 
 ### Advice for the Desperate and/or Clueless!
 
