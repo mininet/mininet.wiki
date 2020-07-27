@@ -61,6 +61,10 @@ Before you send a question to `mininet-discuss`, make sure your question isn't a
 * [Why does my controller, which implements an **Ethernet bridge or learning switch**, not work with my network which has **loops** in it? I can't ping anything!](#ethernet-loops)
 * [Help! Mininet is hanging on startup!](#mininet-hang)
 
+### Mailing List
+
+* [How do I **unsubscribe from the mailing list?**](#maillist)
+
 ### Advice for the Desperate and/or Clueless!
 
 * [Help! **I don't understand OpenFlow** or SDN!](#openflow)
@@ -982,6 +986,21 @@ If rebooting doesn't fix the problem, or if you don't want to reboot, you can re
     sudo dpkg-reconfigure openvswitch-datapath-dkms
     sudo service openvswitch-switch restart
 
+
+***
+<a name="unsubscribe"/>
+
+### How do I **unsubscribe from the mailing list**?
+
+Do *not* write a message to the list saying "please unsubscribe me."
+
+Go to the [link at the bottom of each email](https://mailman.stanford.edu/mailman/listinfo/mininet-discuss). Follow the instructions carefully!
+
+* Check your spam box to make sure you haven't missed any replies or requests from the list server
+* Make sure you send any requests from the correct email address that you subscribed from
+* Make sure you use the correct password (if you don't remember it, you can request a password hint, or check the monthly mailman subscription message)
+* Make sure you reply to the confirmation message that the list server sends you - check your spam box if necessary!
+* Make sure you receive the acknowledgement from the list server - check your spam box if needed!
 
 ***
 <a name="openflow"/>
