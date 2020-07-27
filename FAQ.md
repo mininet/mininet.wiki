@@ -992,7 +992,7 @@ If rebooting doesn't fix the problem, or if you don't want to reboot, you can re
 
 ### How do I **unsubscribe from the mailing list**?
 
-**Do *not* write a message to the list saying "please unsubscribe me."**
+**Do *not* write a message to the list saying "please unsubscribe me." That does not unsubscribe you and only annoys people.**
 
 Go to the [link at the bottom of each email](https://mailman.stanford.edu/mailman/listinfo/mininet-discuss). Follow the instructions carefully!
 
