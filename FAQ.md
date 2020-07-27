@@ -997,10 +997,10 @@ If rebooting doesn't fix the problem, or if you don't want to reboot, you can re
 Go to the [link at the bottom of each email](https://mailman.stanford.edu/mailman/listinfo/mininet-discuss). Follow the instructions carefully!
 
 * Check your spam box to make sure you haven't missed any replies or requests from the list server
-* Make sure you send any requests from the correct email address that you subscribed from
-* Make sure you use the correct password (if you don't remember it, you can request a password hint, or check the monthly mailman subscription message)
-* Make sure you reply to the confirmation message that the list server sends you (and be sure to reply using the correct from: address) -  check your spam box if necessary!
-* Make sure you receive the acknowledgement from the list server - check your spam box if needed!
+* Make sure you **send any requests from the correct email address** that you subscribed from
+* Make sure you **use the correct password** (if you don't remember it, you can request a password hint, or check the monthly mailman subscription message)
+* Make sure you reply to the **confirmation message** that the list server sends you (and be sure to **reply using the correct from: address**) -  check your spam box if necessary!
+* Make sure you receive the **acknowledgement** from the list server - check your spam box if needed!
 
 [Note: I (BL) recently (7/2020) tested this process and it worked correctly when I carefully followed the instructions.]
 
