@@ -1000,7 +1000,7 @@ Go to the list server page, https://mailman.stanford.edu/mailman/listinfo/minine
 
 Important guidelines:
 
-* Make sure you enter the **correct email address that you subscribed with** into the box and press `Unsubscribe or edit options`
+* Make sure you enter the **correct email address that you subscribed with** into the box and press the `Unsubscribe or edit options` button
 * **Check your spam (junk mail) box** to make sure you haven't missed any replies or requests from the list server
 * Make sure you reply to the **confirmation message** that the list server sends you (and be sure to **reply using the correct `From:` address**) - check your spam box if necessary!
 * Make sure you **send any requests or replies from the correct email address** that you subscribed from in the box
