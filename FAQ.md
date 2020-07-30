@@ -63,7 +63,7 @@ Before you send a question to `mininet-discuss`, make sure your question isn't a
 
 ### Mailing List
 
-* [How do I **unsubscribe from the mailing list?**](#unsubscribe)
+* [How do I **unsubscribe from the `mininet-discuss` mailing list?**](#unsubscribe)
 
 ### Advice for the Desperate and/or Clueless!
 
@@ -990,7 +990,7 @@ If rebooting doesn't fix the problem, or if you don't want to reboot, you can re
 ***
 <a name="unsubscribe"/>
 
-### How do I **unsubscribe from the mailing list**?
+### How do I **unsubscribe from the `mininet-discuss` mailing list**?
 
 **Do *not* write a message to the list saying "please unsubscribe me." That does not unsubscribe you and only annoys people on the list.**
 
