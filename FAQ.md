@@ -994,7 +994,9 @@ If rebooting doesn't fix the problem, or if you don't want to reboot, you can re
 
 **Do *not* write a message to the list saying "please unsubscribe me." That does not unsubscribe you and only annoys people on the list.**
 
-Go to the [link at the bottom of each email](https://mailman.stanford.edu/mailman/listinfo/mininet-discuss), https://mailman.stanford.edu/mailman/listinfo/mininet-discuss, and **carefully follow the instructions on that page**.
+Go to the (https://mailman.stanford.edu/mailman/listinfo/mininet-discuss), https://mailman.stanford.edu/mailman/listinfo/mininet-discuss, and **carefully follow the instructions on that page**.
+
+Note that each email from the list server includes a link to this page, in case you forget it.
 
 Important guidelines:
 
