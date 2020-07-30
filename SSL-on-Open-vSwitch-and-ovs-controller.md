@@ -50,8 +50,8 @@ Next, below is a sample Mininet Python script. Run this Mininet script that crea
         net.stop()
         
     if __name__ == '__main__':
-    setLogLevel( 'info' )
-    emptyNet()
+        setLogLevel( 'info' )
+        emptyNet()
 
 When you run the script, you will see that a PingAll test ran and passed. You can also check and see that switch is connected using SSL.
 
