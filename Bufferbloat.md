@@ -111,7 +111,7 @@ Adjust command line parameters to generate the figure you want.
 
 The script will also host a webserver on the machine and you can use the url the script provided to access to your figures if it is a remote machine w/ public IP. [Sample figures](http://yuba.stanford.edu/~huangty/cs144/). If you are unable to see the cwnd, ensure you run wget *after* you started the monitor.sh script.
 
-By no you will have realized that the buffer in the Headend router is so large that when it fills up with iperf packets, it delays the short wget flow. Next we’ll look at two ways to reduce the problem.
+By now you will have realized that the buffer in the Headend router is so large that when it fills up with iperf packets, it delays the short wget flow. Next we’ll look at two ways to reduce the problem.
 
 ## Part 5:  Make the router buffer smaller. Reduce it from 100 packets to 20 packets.
 
