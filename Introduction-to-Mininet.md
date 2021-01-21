@@ -177,9 +177,6 @@ For example, here is a simple network topology (based on
 `mininet/topo.py:SingleSwitchTopo`) which consists of a specified number
 of hosts (`h1` through `hN`) connected to a single switch (`s1`).  
 
-Please take note of the naming convention. Switches are prefixed with a 's' or 'S'.
-To use custom names you must also update the datapath id.
-
 Note that this is the recommended (simplified) topology syntax introduced
 in Mininet 2.2:
 
