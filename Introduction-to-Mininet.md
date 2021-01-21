@@ -178,7 +178,7 @@ For example, here is a simple network topology (based on
 of hosts (`h1` through `hN`) connected to a single switch (`s1`).  
 
 Please take note of the naming conventions. Hosts are prefixed with a 'h' or 'H' and switches are prefixed with a 's' or 'S'.
-You maybe tempted to name a switch a custom name, DO NOT.  Issues have been experienced by deviating
+You maybe tempted to use a custom name, DO NOT.  Issues have been experienced by deviating
 from this naming convention (Ref: https://mailman.stanford.edu/pipermail/mininet-discuss/2014-August/004960.html):
 
 Note that this is the recommended (simplified) topology syntax introduced
