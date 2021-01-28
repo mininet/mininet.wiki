@@ -1,0 +1,9 @@
+Mininet 2.3.0 brings Python 3 support to Mininet!
+
+Python 2 is still supported by Mininet, but it may be harder to use because of official deprecation by the CPython project as well as eroding support from Linux distributions such as Ubuntu. Nonetheless it should be possible to install both Python 2 and Python 3 versions of Mininet in Ubuntu 20.04 LTS, and the Mininet 2.3.0 VMs include both Python 2 and Python 3.
+
+Mininet continuous integration (CI) testing has also switched from Travis to Github Actions. Thanks to Travis.org for years of helpful CI support.
+
+Mininet VMs are currently being built on an experimental basis using Actions at 
+
+
