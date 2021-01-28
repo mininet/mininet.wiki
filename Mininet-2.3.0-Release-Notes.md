@@ -6,5 +6,7 @@
 
 * Mininet continuous integration (CI) testing has also switched from Travis to Github Actions. Thanks to Travis.org for years of helpful CI support.
 
+* Mininet CI testing currently tests Mininet 2.3.0 on Ubuntu 20.04, 18.04, 16.04 for 64-bit/amd64 and 16.04 for 32-bit/i386.
+
 * Mininet VMs are currently being built on an experimental basis using Actions at https://github.com/mininet/vm-build/actions .
 
