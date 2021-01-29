@@ -1,6 +1,6 @@
-(Work in progress)
+*work in progress*
 
-### Features and Changest
+### Features and Changes
 
 * Mininet 2.3.0 brings **Python 3** support to Mininet!
 
