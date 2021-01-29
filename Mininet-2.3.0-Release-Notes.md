@@ -1,4 +1,4 @@
-*work in progress*
+*work in progress - 2.3.0 beta coming soon!*
 
 ### Features and Changes
 
