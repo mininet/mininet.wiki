@@ -1,8 +1,8 @@
 *work in progress - 2.3.0 beta coming soon!*
 
-### Major Features and Changes
+### Python 3 Support
 
-* Mininet 2.3.0 brings **Python 3** support to Mininet!
+Mininet 2.3.0 brings **Python 3** support to Mininet!
 
   Python 2 is still supported by Mininet, but it may become harder to use because of official deprecation by the CPython project as well as eroding support from Linux distributions such as Ubuntu. Nonetheless it should be possible to install both Python 2 and Python 3 versions of Mininet in Ubuntu 20.04 LTS, and the Mininet 2.3.0 VMs include both Python 2 and Python 3. In the future we may wish to explore running under `pypy` for Python 2 as it may be better supported.
 
@@ -29,6 +29,7 @@
 
       printf "px from sys import version_info;print(version_info)" | sudo mn -v output
   
+### Other Features and Changes
 
 * Mininet continuous integration (CI) testing has switched from Travis to Github Actions. Thanks to Travis.org for years of helpful CI support for Mininet and other open source projects.
 
