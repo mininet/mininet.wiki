@@ -1,10 +1,34 @@
 *work in progress - 2.3.0 beta coming soon!*
 
-### Features and Changes
+### Major Features and Changes
 
 * Mininet 2.3.0 brings **Python 3** support to Mininet!
 
   Python 2 is still supported by Mininet, but it may become harder to use because of official deprecation by the CPython project as well as eroding support from Linux distributions such as Ubuntu. Nonetheless it should be possible to install both Python 2 and Python 3 versions of Mininet in Ubuntu 20.04 LTS, and the Mininet 2.3.0 VMs include both Python 2 and Python 3. In the future we may wish to explore running under `pypy` for Python 2 as it may be better supported.
+
+  To install a Python 2 `mn` command:
+
+      PYTHON=python2 mininet/util/install.sh -n
+
+  To install Python 3 `mn`:
+
+      PYTHON=python3 mininet/util/install.sh -n
+
+  Note that `-n` just installs `mn` and the base Mininet dependencies. Typically for a minimal usable Mininet
+  you might want `-nfv` for Mininet, the (OpenFlow 1.0) user switch and controller, and Open vSwitch.
+
+  To run `mn` using Python 3 explicitly:
+
+      sudo python3 `which mn`
+
+  To run `mn` using Python 2 explicitly:
+
+      sudo python2 `which mn`
+
+  To find out which version of Python `mn` is using by default:
+
+      printf "px from sys import version_info;print(version_info)" | sudo mn -v output
+  
 
 * Mininet continuous integration (CI) testing has switched from Travis to Github Actions. Thanks to Travis.org for years of helpful CI support for Mininet and other open source projects.
 
