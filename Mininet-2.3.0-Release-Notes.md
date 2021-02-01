@@ -1,4 +1,4 @@
-*work in progress - 2.3.0 beta coming soon!*
+*2.3.0 beta*
 
 ### Python 3 Support
 
@@ -39,7 +39,12 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
 
 ### Errata
 
-(TBD)
+Currently `rc-local.service` is not running correctly in Ubuntu 18.04 Mininet VMs such as
+`mininet-2.3.0b2-210131-ubuntu-18.04.5-server-amd64.ovf`. This causes `sshd` to fail because
+its keys are generated. To fix this and generate new keys, run
+
+    sudo dpkg-reconfigure openssh-server
+
 
 ### Acknowledgments
 
