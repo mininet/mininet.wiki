@@ -46,6 +46,8 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
 
 * Mininet VMs are currently being built on an experimental basis using Github Actions at https://github.com/mininet/vm-build/actions .
 
+* Many scripts in the Mininet source tree now start with `#!/usr/bin/env python` to facilitate use with `virtualenv`. See below for important security information.
+
 ### Security Warnings and Advisories
 
 Mininet 2.3.0 scripts (such as `mn` and `examples/*` use `#!/usr/bin/env python` in scripts to facilitate direct use with `virtualenv`. This seems like the right thing to do to make it easier to use Mininet with
