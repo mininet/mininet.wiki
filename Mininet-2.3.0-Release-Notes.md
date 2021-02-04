@@ -1,4 +1,4 @@
-*2.3.0 beta*
+### Mininet 2.3.0 beta
 
 * [Python 3 Support](#python-3-support)
 * [Security Warnings and Advisories](#security-warnings-and-advisories)
