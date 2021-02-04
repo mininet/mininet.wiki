@@ -37,6 +37,19 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
 
 * Mininet VMs are currently being built on an experimental basis using Github Actions at https://github.com/mininet/vm-build/actions .
 
+### Security Warnings and Advisories
+
+Mininet 2.3.0 scripts (such as `mn` and `examples/*` use `#!/usr/bin/env python` in scripts to facilitate direct use with `virtualenv`. This seems like the right thing to do to make it easier to use Mininet with
+`virtualenv`.
+
+However, it is worth noting that this could open up a security hole or reliability issue if you end up executing an unexpected Python interpreter in your path.
+
+When `mn` is installed (for example using `install.sh -n` or `PYTHON=python sudo make install` this `#!` line will be changed to refer to the interpreter used for the installation.
+
+Note that Mininet in general runs as root (at least until we change it to use more granular capabilities) so for safety we recommend running it in a virtual machine that you don't mind destroying accidentally. If you run it in your main OS, you should be careful to avoid running unexpected or undesired code with `root` privileges.
+
+Official Mininet 2.3.0 VMs do not include SSH keys; instead they are regenerated in `/etc/rc.local`. We do not recommend creating or distributing Mininet (or other) VM images with identical SSH keys, since using identical, publicly visible SSH keys compromises SSH privacy and also allows the VM image to be impersonated or MITMed.
+
 ### Errata
 
 Currently `rc-local.service` is not running correctly in Ubuntu 18.04 Mininet VMs such as
