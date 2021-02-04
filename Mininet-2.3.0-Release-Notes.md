@@ -1,5 +1,10 @@
 *2.3.0 beta*
 
+* [Python 3 Support](python-3-support)
+* [Security Warnings and Advisories](security-warnings-and-advisories)
+* [Errata](errata)
+* [Acknowledgments](acknowledgments)
+
 ### Python 3 Support
 
 Mininet 2.3.0 brings **Python 3** support to Mininet!
