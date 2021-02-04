@@ -1,6 +1,6 @@
 ### Mininet 2.3.0 beta
 
-Welcome to Mininet 2.3.0 beta!
+Welcome to Mininet 2.3.0 beta! Please read these Release Notes carefully. We hope you enjoy using Mininet!
 
 * [Python 3 Support](#python-3-support)
 * [Security Warnings and Advisories](#security-warnings-and-advisories)
