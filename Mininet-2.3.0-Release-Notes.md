@@ -48,7 +48,7 @@ When `mn` is installed (for example using `install.sh -n` or `PYTHON=python sudo
 
 Note that Mininet in general runs as root (at least until we change it to use more granular capabilities) so for safety we recommend running it in a virtual machine that you don't mind destroying accidentally. If you run it in your main OS, you should be careful to avoid running unexpected or undesired code with `root` privileges.
 
-Official Mininet 2.3.0 VMs do not include SSH keys; instead they are regenerated in `/etc/rc.local`. We do not recommend creating or distributing Mininet (or other) VM images with identical SSH keys, since using identical, publicly visible SSH keys compromises SSH privacy and also allows the VM image to be impersonated or MITMed.
+Official Mininet 2.3.0 VMs do not include SSH keys; instead they are regenerated in `/etc/rc.local`. We do not recommend creating, duplicating or distributing Mininet (or other) VM images with identical SSH keys (as some people have done for courses, tutorials, etc.) since using identical, publicly visible SSH keys compromises SSH privacy and also allows the VM image to be impersonated or MITMed.
 
 ### Errata
 
