@@ -75,7 +75,7 @@ its keys are generated. To fix this and generate new keys, run
 
     sudo dpkg-reconfigure openssh-server
 
-This will be fixed in the next set of released VM images.
+This is fixed in `master` and should be reflected in the next set of 2.3.0 VM images.
 
 To generate the API documentation, we are still using the older `doxypy` and installing it using `pip`. We may switch to `doxypypy` in the future, but `python3-doxypypy` see=ms to be broken in Ubuntu 20.04. Hopefully this will be fixed in the future and we may be able to switch to `doxypypy`.
 
