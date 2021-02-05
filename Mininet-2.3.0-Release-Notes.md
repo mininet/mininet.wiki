@@ -36,7 +36,7 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
 
   To find out which version of Python `mn` is using by default:
 
-      printf "px from sys import version_info;print(version_info)" | sudo mn -v output
+      echo py sys.version_info | sudo mn -v output
   
 ### Other Features and Changes
 
