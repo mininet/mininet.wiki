@@ -71,7 +71,8 @@ Official Mininet 2.3.0 VMs do not include SSH keys; instead they are regenerated
 
 Currently `rc-local.service` is not running correctly in Ubuntu 18.04 Mininet VMs such as
 `mininet-2.3.0b2-210131-ubuntu-18.04.5-server-amd64.ovf`. This causes `sshd` to fail because
-its keys are generated. To fix this and generate new keys, runb
+its keys are generated. To fix this and generate new keys, run
+
     sudo dpkg-reconfigure openssh-server
 
 To generate the API documentation, we are still using the older `doxypy` and installing it using `pip`. We may switch to `doxypypy` in the future, but `python3-doxypypy` see=ms to be broken in Ubuntu 20.04. Hopefully this will be fixed in the future and we may be able to switch to `doxypypy`.
