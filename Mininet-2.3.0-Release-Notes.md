@@ -1,6 +1,6 @@
 ### Mininet 2.3.0 beta
 
-Welcome to Mininet 2.3.0 beta.
+Welcome to [Mininet 2.3.0 beta](/mininet/mininet/releases).
 
 Please read these Release Notes carefully, and enjoy using Mininet!
 
