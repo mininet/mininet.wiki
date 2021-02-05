@@ -69,7 +69,7 @@ Official Mininet 2.3.0 VMs do not include SSH keys; instead they are regenerated
 
 ### Errata
 
-Currently `rc-local.service` is not running correctly in Ubuntu 18.04 Mininet VMs such as
+In 2.3.0b2, `rc-local.service` is not running correctly in Ubuntu 18.04 Mininet VMs such as
 `mininet-2.3.0b2-210131-ubuntu-18.04.5-server-amd64.ovf`. This causes `sshd` to fail because
 its keys are generated. To fix this and generate new keys, run
 
