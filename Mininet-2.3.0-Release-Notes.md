@@ -56,7 +56,7 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
 
 ### Security Warnings and Advisories
 
-Mininet 2.3.0 scripts (such as `mn` and `examples/*` use `#!/usr/bin/env python` in scripts to facilitate direct use with `virtualenv`. This seems like the right thing to do to make it easier to use Mininet with
+The scripts included with Mininet 2.3.0 (such as `mn` and `examples/*` now use `#!/usr/bin/env python` to facilitate direct use with `virtualenv`. This seems like the right thing to do to make it easier to use Mininet with
 `virtualenv`.
 
 However, it is worth noting that this could open up a security hole or reliability issue if you end up executing an unexpected Python interpreter in your path.
