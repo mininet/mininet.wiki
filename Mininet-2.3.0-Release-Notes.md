@@ -48,9 +48,9 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
 
 * `RyuController` has been simplified and updated for the current Ryu
 
-    The Ryu() constructor has changed slightly. We still add
+    The `Ryu()` constructor has changed slightly. We still add
     `--ofp-tcp-listen-port %s` to the end of `cargs` to make
-    Controller() happy.
+    `Controller()` happy.
     
     `command` is now `ryu run` so it includes the `run` command
     but can be specified explicitly as needed.
