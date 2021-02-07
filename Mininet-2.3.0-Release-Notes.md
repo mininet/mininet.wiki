@@ -59,7 +59,7 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
     
        mn --controller ryu
     
-    and pass alternate modules such as simple_switch_13:
+    and pass alternate modules such as `simple_switch_13`:
     
        mn --controller ryu,ryu.app.simple_switch_13
     
