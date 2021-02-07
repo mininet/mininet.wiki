@@ -65,7 +65,7 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
     
     Unfortunately `simple_switch_stp` seems like it may be broken
     for Python 3.8, which is too bad because we'd like to test
-    the Torus topo with it.
+    `TorusTopo` with it.
 
 * Mininet continuous integration (CI) testing has switched from Travis to Github Actions. Thanks to Travis.org for years of helpful CI support for Mininet and other open source projects.
 
