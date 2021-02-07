@@ -46,6 +46,27 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
   
 ### Other Features and Changes
 
+* `RyuController` has been simplified and updated for the current Ryu
+
+    The Ryu() constructor has changed slightly. We still add
+    `--ofp-tcp-listen-port %s` to the end of `cargs` to make
+    Controller() happy.
+    
+    `command` is now `ryu run` so it includes the `run` command
+    but can be specified explicitly as needed.
+    
+    You should be able to run Ryu's simple_switch by using:
+    
+       mn --controller ryu
+    
+    and pass alternate modules such as simple_switch_13:
+    
+       mn --controller ryu,ryu.app.simple_switch_13
+    
+    Unfortunately `simple_switch_stp` seems like it may be broken
+    for Python 3.8, which is too bad because we'd like to test
+    the Torus topo with it.
+
 * Mininet continuous integration (CI) testing has switched from Travis to Github Actions. Thanks to Travis.org for years of helpful CI support for Mininet and other open source projects.
 
 * Mininet CI testing currently tests Mininet 2.3.0 on Ubuntu 20.04, 18.04, 16.04 for 64-bit/amd64 and 16.04 for 32-bit/i386.
