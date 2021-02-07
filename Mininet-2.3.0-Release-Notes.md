@@ -69,7 +69,7 @@ Official Mininet 2.3.0 VMs do not include SSH keys; instead they are regenerated
 
 ### Errata
 
-`TCLink` seems to be applying delay on both sides of a link, resulting in double the specified delay. This probably warrants further investigation. See issue [#1029](/mininet/mininet/issues/1029).
+**`TCLink` seems to be applying delay on both sides of a link**, resulting in double the specified delay. This probably warrants further investigation. See issue [#1029](/mininet/mininet/issues/1029).
 
 `rc-local.service` is not running correctly in Ubuntu 18.04 Mininet 2.3.0b2 VMs such as
 `mininet-2.3.0b2-210131-ubuntu-18.04.5-server-amd64.ovf`. This causes `sshd` to fail because
