@@ -96,7 +96,7 @@ An unofficial `pypi` repo has been created by third parties; we do not currently
 
 ### Errata
 
-`--twait` is broken in rc1 but will be fixed in rc2/final.
+`--twait` is broken in rc1 but fixed in rc2.
 
 `rc-local.service` is not running correctly in Ubuntu 18.04 Mininet 2.3.0b2 VMs such as
 `mininet-2.3.0b2-210131-ubuntu-18.04.5-server-amd64.ovf`. This causes `sshd` to fail because
