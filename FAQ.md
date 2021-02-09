@@ -413,7 +413,9 @@ In order for DNS to work in the Mininet hosts, you should not be using
 `dnsmasq` or `systemd` for local caching and resolution.
 
 This means that your `/etc/resolv.conf` should not have a loopback address
-for DNS service by default.
+(e.g. 127.0.0.53) for DNS service, because the DNS server will not be
+reachable from the Mininet hosts, whose loopback addresses are private
+and loop back to themselves rather than the root namespace.
 
 On a `systemd` system you should make sure that `/etc/resolv.conf` is not
 a symlink to a `resolv.conf` with a loopback address. Instead the file
