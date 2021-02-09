@@ -110,6 +110,8 @@ To generate the API documentation, we are still using the older `doxypy` and ins
 
 The API documentation at https://api.mininet.org will be updated at a future date.
 
+Installation on {Fedora, RHEL, OpenSUSE, Raspbian} has not been tested and may be revised at a future date. Ubuntu is tested in CI, and Debian should work as well.
+
 ### Acknowledgments
 
 Thanks to all of the Mininet users and contributors!
