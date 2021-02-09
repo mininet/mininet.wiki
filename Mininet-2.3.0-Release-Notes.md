@@ -67,7 +67,7 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
     for Python 3.8, which is too bad because we'd like to test
     `TorusTopo` with it.
 
-* Mininet continuous integration (CI) testing has switched from Travis to Github Actions. Thanks to Travis.org for years of helpful CI support for Mininet and other open source projects.
+* Mininet continuous integration (CI) testing has switched from Travis to [Github Actions](/mininet/mininet/actions). Thanks to Travis.org for years of helpful CI support for Mininet and other open source projects.
 
 * Mininet CI testing currently tests Mininet 2.3.0 on Ubuntu 20.04, 18.04, 16.04 for 64-bit/amd64 and 16.04 for 32-bit/i386.
 
