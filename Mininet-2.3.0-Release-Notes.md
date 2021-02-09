@@ -88,6 +88,12 @@ Note that Mininet in general runs as `root` (at least until we change it to use 
 
 Official Mininet 2.3.0 VMs do not include SSH keys; instead they are regenerated in `/etc/rc.local`. We do not recommend creating, duplicating or distributing Mininet (or other) VM images with identical SSH keys (as some people have done for courses, tutorials, etc.) since using identical, publicly visible SSH keys compromises SSH privacy and also allows the VM image to be impersonated or MITMed.
 
+An unofficial `pypi` repo has been created by third parties; we do not currently recommend its use because:
+
+1) It may not be up-to-date with the exact code from the Mininet repo
+2) Mininet cannot be fully installed using `pip` or `pip3` (it requires `mnexec`, which must be
+   compiled for the particular architecture such as `arm64`, `i386`, `armhf`, etc.
+
 ### Errata
 
 `rc-local.service` is not running correctly in Ubuntu 18.04 Mininet 2.3.0b2 VMs such as
