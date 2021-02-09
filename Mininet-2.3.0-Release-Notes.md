@@ -108,7 +108,7 @@ Although Mininet uses `pip` and `pip3` to install itself from source, this does 
 
 `install.sh -3f` currently fails on Ubuntu 20 due to the https://github.com/CPqD/ofsoftswitch13 build being broken. Hopefully this can be resolved in the upstream project.
 
-`net.waitConnected()` currently fails with `ofsoftswitch13` due to `dpctl` not working as expected.
+`net.waitConnected()` currently hangs with `ofsoftswitch13` due to `dpctl` not working as expected. As a workaround, please specify a timeout (e.g. `--twait 5`.)
 
 To generate the API documentation, we are still using the older `doxypy` and installing it using `pip`. We may switch from `doxypy` to `doxypypy` in the future, but `python3-doxypypy` see=ms to be broken in Ubuntu 20.04. Hopefully this will be fixed in the future and we may be able to switch to `doxypypy`.
 
