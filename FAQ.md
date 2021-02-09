@@ -410,7 +410,18 @@ In Mininet 2.2 and newer, you can use the `--nat` option:
     mn --nat ...
 
 In order for DNS to work in the Mininet hosts, you should not be using
-`dnsmasq` for local caching. If you are running `NetworkManager` on Ubuntu,
+`dnsmasq` or `systemd` for local caching and resolution.
+
+This means that your `/etc/resolv.conf` should not have a loopback address
+for DNS service by default.
+
+On a `systemd` system you should make sure that `/etc/resolv.conf` is not
+a symlink to a `resolv.conf` with a loopback address. Instead the file
+should have the address of a real DNS server. If you do not have a local
+DNS server you may wish to use an external public DNS service such as
+CloudFlare (1.1.1.1) or Google (8.8.8.8), which are both easy to remember.
+
+If you are running `NetworkManager` on older releases of Ubuntu,
 you can disable `dnsmasq` by editing `/etc/NetworkManager/NetworkManager.conf`
 and making sure this line is commented out:
 
