@@ -110,9 +110,9 @@ To generate the API documentation, we are still using the older `doxypy` and ins
 
 The API documentation at https://api.mininet.org will be updated at a future date.
 
-Installation on {Fedora, RHEL, OpenSUSE, Raspbian, etc.} has not been tested and may be revised at a future date. Ubuntu is tested in CI, and Debian should work as well.
+Installation on {Fedora, RHEL, OpenSUSE, Raspbian, etc.} has not been tested and may be revised at a future date. Ubuntu is tested in CI, and Debian 10 passed all tests in manual testing.
 
-`install.sh -fnv` on Fedora 33 does not appear to install all dependencies, and `make test` currently does not complete without errors. 
+`install.sh -fnv` on Fedora 33 does not appear to install all dependencies, and `make test` currently does not complete without errors. We welcome pull requests to enable all of the tests to pass on Fedora and other distributions.
 
 ### Acknowledgments
 
