@@ -112,6 +112,8 @@ The API documentation at https://api.mininet.org will be updated at a future dat
 
 Installation on {Fedora, RHEL, OpenSUSE, Raspbian, etc.} has not been tested and may be revised at a future date. Ubuntu is tested in CI, and Debian should work as well.
 
+`install.sh -fnv` on Fedora does not appear to install all dependencies, and `make test` currently does not complete without errors. 
+
 ### Acknowledgments
 
 Thanks to all of the Mininet users and contributors!
