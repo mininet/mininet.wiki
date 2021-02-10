@@ -107,7 +107,10 @@ The API documentation at https://api.mininet.org will be updated at a future dat
 
 Installation on {Fedora, RHEL, OpenSUSE, Raspbian, etc.} has not been fully tested and may be revised at a future date. Ubuntu is tested in CI, and Debian 10 passed all tests in manual testing.
 
-`install.sh -fnv` on Fedora 33 does not appear to install all dependencies, and `make test` currently has many test failures, some of them apparently related to performance modeling (e.g. `CPULimitedHost` and `TCIntf.) We welcome pull requests to enable all of the tests to pass on Fedora and other distributions.
+`install.sh -fnv` on Fedora 33 does not appear to install all dependencies, and `make test` currently has many test failures, some of them apparently related to performance modeling (e.g. `CPULimitedHost` and `TCIntf.) We welcome 
+pull requests to enable all of the tests to pass on Fedora and other distributions.
+
+Debian packaging in `debian/` is not up to date but may be updated in the future.
 
 ### Acknowledgments
 
