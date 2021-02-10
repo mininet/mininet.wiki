@@ -1,4 +1,4 @@
-### Mininet 2.3.0rc1 (Pre-release notes - will change before final!)
+### Mininet 2.3.0rc2 (Pre-release notes - will change before final!)
 
 **Welcome to [Mininet 2.3.0](/mininet/mininet/releases) !**
 
