@@ -99,7 +99,7 @@ Although Mininet uses `pip` and `pip3` to install itself from source, this does 
 
 `net.waitConnected()` currently hangs with `ofsoftswitch13` due to `dpctl` not working as expected. As a workaround, please specify a timeout (e.g. `--twait 5`.)
 
-Some tests dump their output to `stdout`; this is for diagnostic purposes due to failures in CI.
+Some tests dump their output to `stdout`; this was changed to help diagnose some test failures seen running on GitHub Actions CI but not when run locally.
 
 To generate the API documentation, we are still using the older `doxypy` and installing it using `pip`. We may switch from `doxypy` to `doxypypy` in the future, but `python3-doxypypy` see=ms to be broken in Ubuntu 20.04. Hopefully this will be fixed in the future and we may be able to switch to `doxypypy`.
 
