@@ -5,6 +5,7 @@
 Please read these Release Notes carefully, and enjoy using Mininet!
 
 * [Python 3 Support](#python-3-support)
+* [Other Features and Changes](#other-features-and-changes)
 * [Security Warnings and Advisories](#security-warnings-and-advisories)
 * [Errata](#errata)
 * [Acknowledgments](#acknowledgments)
@@ -62,10 +63,6 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
     and pass alternate modules such as `simple_switch_13`:
     
        mn --controller ryu,ryu.app.simple_switch_13
-    
-    Unfortunately `simple_switch_stp` seems like it may be broken
-    for Python 3.8, which is too bad because we'd like to test
-    `TorusTopo` with it.
 
 * Mininet continuous integration (CI) testing has switched from Travis to [Github Actions](/mininet/mininet/actions). Thanks to Travis.org for years of helpful CI support for Mininet and other open source projects.
 
@@ -95,16 +92,6 @@ An unofficial `pypi` repo has been created by third parties; we do not currently
    compiled for the particular architecture such as `arm64`, `i386`, `armhf`, etc.
 
 ### Errata
-
-`--twait` is broken in rc1 but fixed in rc2.
-
-`rc-local.service` is not running correctly in Ubuntu 18.04 Mininet 2.3.0b2 VMs such as
-`mininet-2.3.0b2-210131-ubuntu-18.04.5-server-amd64.ovf`. This causes `sshd` to fail because
-its keys are generated. To fix this and generate new keys, run
-
-    sudo dpkg-reconfigure openssh-server
-
-This is fixed in `master` and should be reflected in the next set of 2.3.0 VM images.
 
 Although Mininet uses `pip` and `pip3` to install itself from source, this does not install everything (notably `mnexec` and its documentation), and uninstalling it only removes the Python components. Note that `mnexec` must be compiled for the appropriate architecture (`arm64`, `i386`, `armhf` etc..) In the future we may be able to create a `pip` package that includes binaries for a variety of architectures, or we may include a pure Python version of `mnexec` which would work across architectures. As noted above, we do not currently recommend the third-party, unofficial `pip` packages from `pypi`.
 
