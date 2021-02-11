@@ -92,7 +92,7 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
 
 ### Errata
 
-* Although Mininet uses `pip` and `pip3` to install itself from source, this does not install all of the base requirements for running Mininet (notably `mnexec` and its documentation), and uninstalling it only removes the Python components. Note that `mnexec` must be compiled for the appropriate architecture (`arm64`, `i386`, `armhf` etc..) In the future we may be able to create a `pip` package that includes binaries for a variety of architectures, or we may include a pure Python version of `mnexec` which would work across architectures. As noted above, we do not currently recommend the third-party, unofficial `pip` packages from `pypi`.
+* Although Mininet 2.3.0 uses `pip` and `pip3` to install itself from source, this does not currently install all of the base requirements for running Mininet (notably `mnexec` and its documentation), and uninstalling it only removes the Python components. Note that `mnexec` must be compiled for the appropriate architecture (`arm64`, `i386`, `armhf` etc..) In the future we may be able to create a `pip` package that includes binaries for a variety of architectures, or we may include a pure Python version of `mnexec` which would work across architectures. As noted above, we do not currently recommend the third-party, unofficial `pip` packages from `pypi`.
 
 * `install.sh -3f` currently fails on Ubuntu 20 due to the https://github.com/CPqD/ofsoftswitch13 build being broken. Hopefully this can be resolved in the upstream project.
 
