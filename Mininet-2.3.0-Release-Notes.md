@@ -100,7 +100,7 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
 
 * Some tests dump their output to `stdout`; this was changed to help diagnose some test failures seen running on GitHub Actions CI but not when run locally.
 
-* To generate the API documentation, we are still using the older `doxypy` and installing it using `pip`. We may switch from `doxypy` to `doxypypy` in the future, but `python3-doxypypy` see=ms to be broken in Ubuntu 20.04. Hopefully this will be fixed in the future and we may be able to switch to `doxypypy`.
+* To generate the API documentation, we are still using the older `doxypy` and installing it using `pip`. We may switch from `doxypy` to `doxypypy` in the future, but `python3-doxypypy` seems to be broken in Ubuntu 20.04. Hopefully this will be fixed in the future and we may be able to switch to `doxypypy`.
 
 * The API documentation at https://api.mininet.org will be updated at a future date.
 
