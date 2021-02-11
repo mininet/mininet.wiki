@@ -113,7 +113,7 @@ pull requests to enable all of the tests to pass on Fedora and other distributio
   may be `master` rather than a branch corresponding to `2.3.0`. To check out a new
   2.3.0 branch, use
 
-  cd ~/mininet; git checkout -b v2.3.0 2.3.0
+      cd ~/mininet; git checkout -b v2.3.0 2.3.0
 
 * Debian packaging in `debian/` is not up to date but may be updated in the future.
 
