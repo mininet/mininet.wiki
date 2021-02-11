@@ -109,6 +109,12 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
 * `install.sh -fnv` on Fedora 33 does not appear to install all dependencies, and `make test` currently has many test failures, some of them apparently related to performance modeling (e.g. `CPULimitedHost` and `TCIntf.) We welcome 
 pull requests to enable all of the tests to pass on Fedora and other distributions.
 
+* VM Images should have the correct 2.3.0 final installation, but the active branch
+  may be `master` rather than a branch corresponding to `2.3.0`. To check out a new
+  2.3.0 branch, use
+
+  cd ~/mininet; git checkout -b v2.3.0 2.3.0
+
 * Debian packaging in `debian/` is not up to date but may be updated in the future.
 
 ### Acknowledgments
