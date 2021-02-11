@@ -74,43 +74,42 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
 
 ### Security Warnings and Advisories
 
-Scripts included in Mininet 2.3.0 (such as `mn` and `examples/*` now use `#!/usr/bin/env python` to facilitate direct use with `virtualenv`. This seems like the right thing to do to make it easier to use Mininet with
+* Scripts included in Mininet 2.3.0 (such as `mn` and `examples/*` now use `#!/usr/bin/env python` to facilitate direct use with `virtualenv`. This seems like the right thing to do to make it easier to use Mininet with
 `virtualenv` (and potentially Python IDEs that use `virtualenv`.)
 
-However, it is worth noting that this could open up a security hole or reliability issue if you end up executing an unexpected Python interpreter in your path.
+  However, it is worth noting that this could open up a security hole or reliability issue if you end up executing an unexpected Python interpreter in your path.
 
-When `mn` is installed (for example using `install.sh -n` or `PYTHON=python sudo make install` this `#!` line will be changed to refer to the interpreter used for the installation.
+* When `mn` is installed (for example using `install.sh -n` or `PYTHON=python sudo make install` this `#!` line will be changed to refer to the interpreter used for the installation.
 
-Note that Mininet in general runs as `root` (at least until we change it to use more granular capabilities) so for safety we recommend running it in a virtual (or other) machine that you don't mind destroying accidentally. If you run it in your main OS, you should be careful to avoid running unexpected or undesired code with `root` privileges. Note that VM execution isn't 100% secure; virtual drivers often contain bugs that can enable VM escape or privilege escalation.
+* Note that Mininet in general runs as `root` (at least until we change it to use more granular capabilities) so for safety we recommend running it in a virtual (or other) machine that you don't mind destroying accidentally. If you run it in your main OS, you should be careful to avoid running unexpected or undesired code with `root` privileges. Note that VM execution isn't 100% secure; virtual drivers often contain bugs that can enable VM escape or privilege escalation.
 
-Official Mininet 2.3.0 VMs do not include SSH keys; instead they are regenerated in `/etc/rc.local`. We do not recommend creating, duplicating or distributing Mininet (or other) VM images with identical SSH keys (as some people have done for courses, tutorials, etc.) since using identical, publicly visible SSH keys compromises SSH privacy and also allows the VM image to be impersonated or MITMed.
+* Official Mininet 2.3.0 VMs do not include SSH keys; instead they are regenerated in `/etc/rc.local`. We do not recommend creating, duplicating or distributing Mininet (or other) VM images with identical SSH keys (as some people have done for courses, tutorials, etc.) since using identical, publicly visible SSH keys compromises SSH privacy and also allows the VM image to be impersonated or MITMed.
 
-An unofficial `pypi` repo has been created by third parties; we do not currently recommend its use because:
+* An unofficial `pypi` repo has been created by third parties; we do not currently recommend its use because:
 
-1) It may not be up-to-date with the exact code from the Mininet repo
-2) Mininet cannot be fully installed using `pip` or `pip3` (it requires `mnexec`, which must be
-   compiled for the particular architecture such as `arm64`, `i386`, `armhf`, etc.
+  1) It may not be up-to-date with the exact code from the Mininet repo
+  2) Mininet cannot be fully installed using `pip` or `pip3` (it requires `mnexec`, which must be compiled for the particular architecture such as `arm64`, `i386`, `armhf`, etc.
 
 ### Errata
 
-Although Mininet uses `pip` and `pip3` to install itself from source, this does not install everything (notably `mnexec` and its documentation), and uninstalling it only removes the Python components. Note that `mnexec` must be compiled for the appropriate architecture (`arm64`, `i386`, `armhf` etc..) In the future we may be able to create a `pip` package that includes binaries for a variety of architectures, or we may include a pure Python version of `mnexec` which would work across architectures. As noted above, we do not currently recommend the third-party, unofficial `pip` packages from `pypi`.
+* Although Mininet uses `pip` and `pip3` to install itself from source, this does not install all of the base requirements for running Mininet (notably `mnexec` and its documentation), and uninstalling it only removes the Python components. Note that `mnexec` must be compiled for the appropriate architecture (`arm64`, `i386`, `armhf` etc..) In the future we may be able to create a `pip` package that includes binaries for a variety of architectures, or we may include a pure Python version of `mnexec` which would work across architectures. As noted above, we do not currently recommend the third-party, unofficial `pip` packages from `pypi`.
 
-`install.sh -3f` currently fails on Ubuntu 20 due to the https://github.com/CPqD/ofsoftswitch13 build being broken. Hopefully this can be resolved in the upstream project.
+* `install.sh -3f` currently fails on Ubuntu 20 due to the https://github.com/CPqD/ofsoftswitch13 build being broken. Hopefully this can be resolved in the upstream project.
 
-`net.waitConnected()` currently hangs with `ofsoftswitch13` due to `dpctl` not working as expected. As a workaround, please specify a timeout (e.g. `--twait 5`.)
+* `net.waitConnected()` currently hangs with `ofsoftswitch13` due to `dpctl` not working as expected. As a workaround, please specify a timeout (e.g. `--twait 5`.)
 
-Some tests dump their output to `stdout`; this was changed to help diagnose some test failures seen running on GitHub Actions CI but not when run locally.
+* Some tests dump their output to `stdout`; this was changed to help diagnose some test failures seen running on GitHub Actions CI but not when run locally.
 
-To generate the API documentation, we are still using the older `doxypy` and installing it using `pip`. We may switch from `doxypy` to `doxypypy` in the future, but `python3-doxypypy` see=ms to be broken in Ubuntu 20.04. Hopefully this will be fixed in the future and we may be able to switch to `doxypypy`.
+* To generate the API documentation, we are still using the older `doxypy` and installing it using `pip`. We may switch from `doxypy` to `doxypypy` in the future, but `python3-doxypypy` see=ms to be broken in Ubuntu 20.04. Hopefully this will be fixed in the future and we may be able to switch to `doxypypy`.
 
-The API documentation at https://api.mininet.org will be updated at a future date.
+* The API documentation at https://api.mininet.org will be updated at a future date.
 
-Installation on {Fedora, RHEL, OpenSUSE, Raspbian, etc.} has not been fully tested and may be revised at a future date. Ubuntu is tested in CI, and Debian 10 passed all tests in manual testing.
+* Installation on {Fedora, RHEL, OpenSUSE, Raspbian, etc.} has not been fully tested and may be revised at a future date. Ubuntu is tested in CI, and Debian 10 passed all tests in manual testing.
 
-`install.sh -fnv` on Fedora 33 does not appear to install all dependencies, and `make test` currently has many test failures, some of them apparently related to performance modeling (e.g. `CPULimitedHost` and `TCIntf.) We welcome 
+* `install.sh -fnv` on Fedora 33 does not appear to install all dependencies, and `make test` currently has many test failures, some of them apparently related to performance modeling (e.g. `CPULimitedHost` and `TCIntf.) We welcome 
 pull requests to enable all of the tests to pass on Fedora and other distributions.
 
-Debian packaging in `debian/` is not up to date but may be updated in the future.
+* Debian packaging in `debian/` is not up to date but may be updated in the future.
 
 ### Acknowledgments
 
