@@ -110,8 +110,8 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
 pull requests to enable all of the tests to pass on Fedora and other distributions.
 
 * VM Images should have the correct 2.3.0 final installation, but the active branch
-  may be `master` rather than a branch corresponding to `2.3.0`. To check out a new
-  2.3.0 branch, use
+  may be `master` rather than a branch corresponding to `2.3.0`. To check out a
+  specific 2.3.0 branch, use
 
       cd ~/mininet; git checkout -b v2.3.0 2.3.0
 
