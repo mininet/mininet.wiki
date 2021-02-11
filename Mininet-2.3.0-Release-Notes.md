@@ -87,8 +87,8 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
 
 * An unofficial `pypi` repo has been created by third parties; we do not currently recommend its use because:
 
-  1) It may not be up-to-date with the exact code from the Mininet repo
-  2) Mininet cannot be fully installed using `pip` or `pip3` (it requires `mnexec`, which must be compiled for the particular architecture such as `arm64`, `i386`, `armhf`, etc.
+  - It may not be up-to-date with the exact code from the Mininet repo
+  - Mininet cannot be fully installed using `pip` or `pip3` (it requires `mnexec`, which must be compiled for the particular architecture such as `arm64`, `i386`, `armhf`, etc.)
 
 ### Errata
 
