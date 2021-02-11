@@ -79,7 +79,7 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
 
   However, it is worth noting that this could open up a security hole or reliability issue if you end up executing an unexpected Python interpreter in your path.
 
-* When `mn` is installed (for example using `install.sh -n` or `PYTHON=python sudo make install` this `#!` line will be changed to refer to the interpreter used for the installation.
+  Note when `mn` is installed (for example using `install.sh -n` or `PYTHON=python sudo make install` this `#!` line will be changed to refer to the interpreter used for the installation.
 
 * Note that Mininet in general runs as `root` (at least until we change it to use more granular capabilities) so for safety we recommend running it in a virtual (or other) machine that you don't mind destroying accidentally. If you run it in your main OS, you should be careful to avoid running unexpected or undesired code with `root` privileges. Note that VM execution isn't 100% secure; virtual drivers often contain bugs that can enable VM escape or privilege escalation.
 
