@@ -118,9 +118,6 @@ pull requests to enable all of the tests to pass on Fedora and other distributio
 
       sudo apt install wireshark-gtk
 
-* The OpenFlow filter (`of`) for Wireshark may not be working properly in the Ubuntu 20.04 VM image and possibly
-  others.
-
 * Debian packaging in the Mininet github repo is not up to date but may be updated in the future.
 
 ### Acknowledgments
