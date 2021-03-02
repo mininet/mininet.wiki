@@ -119,4 +119,6 @@ pull requests to enable all of the tests to pass on Fedora and other distributio
 
 Thanks to Tomasz Buchert and Santiago Ruano Rincón for Debian 11 packaging and release support!
 
+Thanks to the FAUCET project and Google for supporting the Python 3 work.
+
 Thanks to all of the Mininet users and contributors!
