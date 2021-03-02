@@ -130,7 +130,13 @@ to see where the X11 forwarding is failing.
 
 By default `ssh -X` times out after a while - you may prefer `ssh -Y` for that reason, although it is less secure.
 
-If you are running Mininet using `sudo`, make sure that `sudo xterm` works properly and fix it if it doesn't.
+If you are using X11 forwarding with `ssh`, you may get `X11 connection rejected because of wrong authentication`. **This issue can be averted using `sudo HOME=~` or `sudo -E` instead of `sudo`.**
+
+For example:
+
+    sudo HOME=~ xterm
+
+should work with `ssh`'s X11 forwarding.
 
 There is **a wealth of information on the internet** explaining how to set up X11 forwarding correctly on any platform. This is easily found using Google or the search engine of your choice.
 
