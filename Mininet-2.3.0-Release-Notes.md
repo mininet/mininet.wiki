@@ -102,8 +102,6 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
 
 * To generate the API documentation, we are still using the older `doxypy` and installing it using `pip`. We may switch from `doxypy` to `doxypypy` in the future, but `python3-doxypypy` seems to be broken in Ubuntu 20.04. Hopefully this will be fixed in the future and we may be able to switch to `doxypypy`.
 
-* The API documentation at https://api.mininet.org will be updated at a future date.
-
 * Installation on {Fedora, RHEL, OpenSUSE, Raspbian, etc.} has not been fully tested and may be revised at a future date. Ubuntu is tested in CI, and Debian 10 passed all tests in manual testing.
 
 * `install.sh -fnv` on Fedora 33 does not appear to install all dependencies, and `make test` currently has many test failures, some of them apparently related to performance modeling (e.g. `CPULimitedHost` and `TCIntf.) We welcome 
@@ -118,5 +116,7 @@ pull requests to enable all of the tests to pass on Fedora and other distributio
 * Debian packaging in `debian/` is not up to date but may be updated in the future.
 
 ### Acknowledgments
+
+Thanks to Tomasz Buchert and Santiago Ruano Rincón for Debian 11 packaging and release support!
 
 Thanks to all of the Mininet users and contributors!
