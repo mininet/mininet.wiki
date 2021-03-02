@@ -27,6 +27,7 @@ Before you send a question to `mininet-discuss`, make sure your question isn't a
 * [Help! I **can't import the `.ovf`** into VirtualBox/VMware/etc.!](#virtualbox-import)
 * [Help! I **can't connect to the internet** on the Mininet VM to install packages! (or, I can't SSH into the mininet VM from the host box)](#internet-in-vm)
 * [Help! Mininet is not working in an `lxc` container because of AppArmor!](#lxc-apparmor)
+* [Help! Wireshark fails with `Could not load the Qt platform plugin "xcb"`](#wireshark-xcb-error)
 
 ### Using Mininet
 
@@ -385,6 +386,21 @@ Mininet should work out of the box in a privileged docker container, but AppArmo
 or 
 
     sudo mv /usr/sbin/tcpdump /usr/bin
+
+***
+<a name="wireshark-xcb-error">
+
+### Help! Wireshark fails with `Could not load the Qt platform plugin "xcb"`
+
+Wireshark in Ubuntu doesn't work out of the box with XQuartz (macOS), resulting in
+  the error `Could not load the Qt platform plugin "xcb"…`. This seems to be due to
+  `libdouble-conversion` being broken. To fix it in Ubuntu 20.04:
+
+      $ dpkg -l | grep libdouble-conversion  # to see which version you have
+      $ sudo apt remove libdouble-conversion3  # be sure to specify the right version
+      $ sudo apt autoremove  # get rid of things that depend on library, including wireshark
+      $ sudo apt install wireshark  # reinstall wireshark
+
 
 ***
 <a name="python-api"/>
