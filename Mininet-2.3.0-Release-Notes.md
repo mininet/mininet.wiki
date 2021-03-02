@@ -113,7 +113,7 @@ pull requests to enable all of the tests to pass on Fedora and other distributio
 
       cd ~/mininet; git checkout -b v2.3.0 2.3.0
 
-* Debian packaging in `debian/` is not up to date but may be updated in the future.
+* Debian packaging in the Mininet github repo is not up to date but may be updated in the future.
 
 ### Acknowledgments
 
