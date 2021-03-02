@@ -117,7 +117,7 @@ pull requests to enable all of the tests to pass on Fedora and other distributio
 
 ### Acknowledgments
 
-Thanks to Tomasz Buchert and Santiago Ruano Rincón for Debian 11 packaging and release support!
+Thanks to Tomasz Buchert and Santiago Ruano Rincón for packaging and release support in Debian 11 Bullseye!
 
 Thanks to the FAUCET project and Google for supporting the Python 3 work.
 
