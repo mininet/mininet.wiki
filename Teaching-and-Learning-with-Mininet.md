@@ -1,3 +1,5 @@
+*(this page is also reachable via teaching.mininet.org)*
+
 ### Course Projects
 
 The following programming assignments are based on the ones we use in Stanford CS144 'An Introduction to Computer Networks'. Mininet is used to emulate the network topology in these assignments.
