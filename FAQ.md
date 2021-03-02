@@ -140,6 +140,10 @@ For example:
 
     sudo HOME=~ xterm
 
+or 
+
+    sudo -E xterm
+
 should work with `ssh`'s X11 forwarding.
 
 #### X11 Forwarding and Alternatives
