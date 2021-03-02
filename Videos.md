@@ -28,7 +28,7 @@ Most of these videos are available on YouTube, and we link to several of them on
 
  - CS144 MOOC 2014 - downloading and running Mininet: https://www.youtube.com/watch?v=JDTahECn-O0
 
-### Bob Lantz and Brian O'Connor (ON.Lab)
+### Bob Lantz and Brian O'Connor (ON.Lab/ONF)
 
 - Stanford NetSeminar on Mininet: http://www.youtube.com/watch?v=90fBCO1MMTA [[(Announcement) | NetSeminar Announcement]] [(Slides)](pdf/mininet-netseminar.pdf)
 
