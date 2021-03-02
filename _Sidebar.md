@@ -2,7 +2,7 @@
 * [[Get Started | http://mininet.org/download]]
 * [[Sample Workflow | http://mininet.org/sample-workflow]]
 * [[Walkthrough | http://mininet.org/walkthrough]]
-* [[Overview | http://minient.org/overview]]
+* [[Overview | http://mininet.org/overview]]
 ---
 
 * [[Download | http://mininet.org/download]]
