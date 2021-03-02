@@ -1,11 +1,11 @@
-* [[Mininet | http://mininet.github.com]]
-* [[Get Started | http://mininet.github.com/download]]
-* [[Sample Workflow | http://mininet.github.com/sample-workflow]]
-* [[Walkthrough | http://mininet.github.com/walkthrough]]
-* [[Overview | http://mininet.github.com/overview]]
+* [[Mininet | http://mininet.org]]
+* [[Get Started | http://mininet.org/download]]
+* [[Sample Workflow | http://mininet.org/sample-workflow]]
+* [[Walkthrough | http://mininet.org/walkthrough]]
+* [[Overview | http://minient.org/overview]]
 ---
 
-* [[Download | http://mininet.github.com/download]]
+* [[Download | http://mininet.org/download]]
 * [[Documentation]]
 * [[Papers | Publications]]
 * [[Videos]]
@@ -19,7 +19,7 @@
 
 ---
 
-* [[Support | http://mininet.github.com/support]]
-* [[Contribute | http://mininet.github.com/contribute]]
-* [[News | http://mininet.github.com/blog]]
-* [[Credits | http://mininet.github.com/credits]]
+* [[Support | http://mininet.org/support]]
+* [[Contribute | http://mininet.org/contribute]]
+* [[News | http://mininet.org/blog]]
+* [[Credits | http://mininet.org/credits]]
