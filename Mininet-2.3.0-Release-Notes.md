@@ -114,7 +114,7 @@ pull requests to enable all of the tests to pass on Fedora and other distributio
       cd ~/mininet; git checkout -b v2.3.0 2.3.0
 
 * Qt-based Wireshark doesn't work properly with XQuartz (macOS). As a workaround,
-  you can install wireshark-gtk
+  you can install `wireshark-gtk`L
 
       sudo apt install wireshark-gtk
 
