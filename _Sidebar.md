@@ -13,8 +13,9 @@
 * [[Source Code | https://github.com/mininet/mininet]]
 * [[CI Testing | https://github.com/mininet/mininet/actions]]
 * [[Apps and Tools | Mininet Apps and Tools]]
-* [[FAQ  | FAQ]]
 * [[Teaching | Teaching and Learning with Mininet]]
+* [[FAQ  | FAQ]]
+
 
 
 ---
