@@ -111,10 +111,14 @@ pull requests to enable all of the tests to pass on Fedora and other distributio
 
       cd ~/mininet; git checkout -b v2.3.0 2.3.0
 
-* Qt-based Wireshark doesn't work properly with XQuartz (macOS). As a workaround,
-  you can install `wireshark-gtk`:
+* Wireshark in Ubuntu doesn't work out of the box with XQuartz (macOS), resulting in
+  the error `Could not load the Qt platform plugin "xcb"…`. This seems to be due to
+  `libdouble-conversion` being broken. To fix it in Ubuntu 20.04:
 
-      sudo apt install wireshark-gtk
+  $ dpkg -l | grep libdouble-conversion  # to see which version you have
+  $ sudo apt remove libdouble-conversion3  # be sure to specify the right version
+  $ sudo apt autoremove  # get rid of things that depend on library, including wireshark
+  $ sudo apt install wireshark  # reinstall wireshark
 
 * Debian packaging in the Mininet github repo is not up to date but may be updated in the future.
 
