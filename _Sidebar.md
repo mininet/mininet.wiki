@@ -7,13 +7,15 @@
 
 * [[Download | http://mininet.github.com/download]]
 * [[Documentation]]
+* [[Papers | Publications]]
 * [[Videos]]
+* [[Wiki | Home]]
 * [[Source Code | https://github.com/mininet/mininet]]
+* [[CI Testing | https://github.com/mininet/mininet/actions]]
 * [[Apps and Tools | Mininet Apps and Tools]]
 * [[FAQ  | FAQ]]
-* [[Wiki | Home]]
 * [[Teaching | Teaching and Learning with Mininet]]
-* [[Papers | Publications]]
+
 
 ---
 
