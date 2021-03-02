@@ -392,7 +392,7 @@ or
 
 ### Help! Wireshark fails with `Could not load the Qt platform plugin "xcb"`
 
-Wireshark in Ubuntu doesn't work out of the box with XQuartz (macOS), resulting in
+Wireshark in Ubuntu may not work out of the box with XQuartz (macOS), resulting in
   the error `Could not load the Qt platform plugin "xcb"…`. This seems to be due to
   `libdouble-conversion` being broken. To fix it in Ubuntu 20.04:
 
