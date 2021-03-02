@@ -1,6 +1,4 @@
-### Mininet 2.3.0
-
-**Welcome to [Mininet 2.3.0](/mininet/mininet/releases/tag/2.3.0) !**
+### Welcome to [Mininet 2.3.0](/mininet/mininet/releases/tag/2.3.0)!
 
 Please read these Release Notes carefully, and enjoy using Mininet!
 
