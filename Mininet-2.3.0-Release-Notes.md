@@ -104,7 +104,7 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
 
 * Installation on {Fedora, RHEL, OpenSUSE, Raspbian, etc.} has not been fully tested and may be revised at a future date. Ubuntu is tested in CI, and Debian 10 passed all tests in manual testing.
 
-* `install.sh -fnv` on Fedora 33 does not appear to install all dependencies, and `make test` currently has many test failures, some of them apparently related to performance modeling (e.g. `CPULimitedHost` and `TCIntf.) We welcome 
+* `install.sh -fnv` on Fedora 33 does not appear to install all dependencies, and `make test` currently has many test failures, some of them apparently related to performance modeling (e.g. `CPULimitedHost` and `TCIntf`.) We welcome 
 pull requests to enable all of the tests to pass on Fedora and other distributions.
 
 * VM Images should have the correct 2.3.0 final installation, but the active branch
