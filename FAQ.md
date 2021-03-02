@@ -119,7 +119,7 @@ If things are still not working for you, you will want to make sure that:
 When you log in with `ssh`, your `$DISPLAY` environment variable is set
 X11 terminology is a bit confusing because the X11 server is actually run on the ssh client machine! The ssh client connects to the sshd server, which in turn forwards connections from X11 client applications (such as wireshark) to the local X11 server (usually running on your laptop or whatever machine is sitting in front of you.)
 
-#### Disabling IPv6 and X11 forwarding
+#### Things that may break X11 forwarding
 
 One note: if you have disabled IPv6, you may find that you need to add `AddressFamily inet` to your `/etc/ssh/sshd_config`.
 
@@ -132,7 +132,7 @@ to see where the X11 forwarding is failing.
 
 By default `ssh -X` times out after a while - you may prefer `ssh -Y` for that reason, although it is less secure.
 
-#### X11 forwarding and `sudo`
+#### X11 forwarding and `sudo` (`wrong authentication` error)
 
 If you are using X11 forwarding with `ssh`, you may get `X11 connection rejected because of wrong authentication`. **This issue can be averted using `sudo HOME=~` or `sudo -E` instead of `sudo`.**
 
