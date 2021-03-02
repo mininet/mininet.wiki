@@ -1,4 +1,4 @@
-*(this page is also reachable via teaching.mininet.org)*
+*(this page is also reachable via [teaching.mininet.org](http://teaching.mininet.org))*
 
 ### Course Projects
 
