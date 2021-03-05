@@ -285,6 +285,7 @@ use multiple controllers. The list of controllers will be passed to the `switch`
 constructor.
 
 **Topology note for earlier Mininet Versions (1.0 and 2.0) only**
+
 The topology API has changed slightly across different versions of Mininet. In 1.0, methods such as `addSwitch` and `addHost` were called `add_switch` and `add_host`. Additionally, in both 1.0 and 2.0, the preferred method to override was `__init__` rather than `build`:
 
 ```python
