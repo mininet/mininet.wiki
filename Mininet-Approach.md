@@ -1,6 +1,6 @@
 #### The Mininet Approach to Network Research and Prototyping
 
-Mininet was conceived as a way to make it easy to do Software-Defined Networking research with OpenFlow (now also P4, etc..)
+Mininet was conceived as a way to make it easy to do Software-Defined Networking research.
 
 It is based on several guiding ideas and principles:
 
