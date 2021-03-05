@@ -63,7 +63,7 @@ The Mininet documentation contains a wealth of helpful information including how
 #### Online Courses (free or otherwise)
 
 * **[Software Defined Networking (Coursera,free/paid)](https://www.coursera.org/learn/sdn)** [Nick Feamster](https://people.cs.uchicago.edu/~feamster/)'s (excellent) SDN course
-* [SDN Courses on Udemy (paid)](https://www.udemy.com/courses/search/?src=ukw&q=sdn)
+* [SDN Courses on Udemy (paid)](https://www.udemy.com/courses/search/?src=ukw&q=sdn) Udemy seems to offer several short courses on Mininet and SDN.
 
 <!-- comment this out since it's obsolete
 * [Release Plan](Release-Plan) Planning and task lists for Mininet releases
