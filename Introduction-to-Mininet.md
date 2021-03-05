@@ -265,8 +265,8 @@ Note that since `host`, `switch`, `controller`, and `link` are *constructors*, t
 For example, this is wrong:
 
 ```python
-net = Mininet( topo=SingleSwitchTopo(), link=TCLink(delay='30ms', bw=100) ... )
-                                                   ^ ERROR
+net = Mininet( topo=SingleSwitchTopo(), switch=OVSSWitch(protocols='OpenFlow10') ... )
+                                               ^ ERROR
 ```
 
 However, constructors may be specialized using `functools.partial`:
