@@ -62,8 +62,8 @@ The Mininet documentation contains a wealth of helpful information including how
 
 #### Online Courses (free or otherwise)
 
-* [Beginners SDN Course (Udemy,paid)](https://www.udemy.com/course/beginners-sdn-course-with-ryu-controller-practical-handson/) This course covers Basics of Mininet, writing custom topologies, openflow concepts, RYU SDN controller programming
 * [Software Defined Networking (Coursera,free/paid)](https://www.coursera.org/learn/sdn) Nick Feamster's (excellent) SDN course
+* [Beginners SDN Course (Udemy,paid)](https://www.udemy.com/course/beginners-sdn-course-with-ryu-controller-practical-handson/) This course covers Basics of Mininet, writing custom topologies, openflow concepts, RYU SDN controller programming
 
 <!-- comment this out since it's obsolete
 * [Release Plan](Release-Plan) Planning and task lists for Mininet releases
