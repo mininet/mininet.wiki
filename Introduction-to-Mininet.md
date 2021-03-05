@@ -219,13 +219,14 @@ include:
 
 `Topo`: the base class for Mininet topologies
 
-`build()`: The method to override in your topology class. Constructor parameters (`n`) will be passed through to it automatically by `Topo.__init__()`.
+`build()`: The method to override in your topology class. Constructor parameters (`n`) will be passed through to it automatically by `Topo.__init__()`. This method creates a *template* (basically a graph of node names, and a database of configuration information) which is
+then used by `Mininet` to create the actual topology.
 
-`addSwitch()`: adds a switch to a topology and returns the switch name
+`addSwitch()`: adds a switch to a `Topo` and returns the switch name
 
-`addHost()`: adds a host to a topology and returns the host name
+`addHost()`: adds a host to a `Topo` and returns the host name
 
-`addLink()`: adds a bidirectional link to a topology (and returns a link key, but this is not important).  Links in Mininet are bidirectional unless noted otherwise.
+`addLink()`: adds a bidirectional link to `Topo` (and returns a link key, but this is not important).  Links in Mininet are bidirectional unless noted otherwise.
 
 `Mininet`: main class to create and manage a network
 
