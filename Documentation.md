@@ -22,7 +22,7 @@ The Mininet documentation contains a wealth of helpful information including how
 * **[[Publications]]** Informative Mininet papers, technical reports and presentations
 * **[[FAQ]]** Please read and add to the **[[Frequently Asked Questions | FAQ]]** (and their Answers)
 * [[VM Creation Notes]] How we created the Mininet VM image
-* [Mininet Videos](Videos)
+* **[Mininet Videos](Videos)**
 * [[Mininet Python Style]] Guide
 * [[Cluster Edition Prototype]] - information on experimental cluster features
 
