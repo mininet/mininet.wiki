@@ -202,9 +202,9 @@ def simpleTest():
     topo = SingleSwitchTopo(n=4)
     net = Mininet(topo)
     net.start()
-    print "Dumping host connections"
+    print( "Dumping host connections" )
     dumpNodeConnections(net.hosts)
-    print "Testing network connectivity"
+    print( "Testing network connectivity" )
     net.pingAll()
     net.stop()
 
@@ -346,11 +346,11 @@ def perfTest():
     net = Mininet( topo=topo,
 	           host=CPULimitedHost, link=TCLink )
     net.start()
-    print "Dumping host connections"
+    print( "Dumping host connections" )
     dumpNodeConnections( net.hosts )
-    print "Testing network connectivity"
+    print( "Testing network connectivity" )
     net.pingAll()
-    print "Testing bandwidth between h1 and h4"
+    print( "Testing bandwidth between h1 and h4" )
     h1, h4 = net.get( 'h1', 'h4' )
     net.iperf( (h1, h4) )
     net.stop()
@@ -409,7 +409,7 @@ To run a command in a host and get the output, use the `cmd()` method.
 ```python
     h1 = net.get('h1')	
     result = h1.cmd('ifconfig')
-    print result
+    print( result )
 ```
 
 In many cases, you will wish to run a command in the background for a
@@ -418,16 +418,16 @@ while, stop the command, and save its output to a file:
 ```python
 from time import sleep
 ...
-print "Starting test..."
+print( "Starting test..." )
 h1.cmd('while true; do date; sleep 1; done > /tmp/date.out &')
 sleep(10)
-print "Stopping test"
+print( "Stopping test" (
 h1.cmd('kill %while')
-print "Reading output"
+print( "Reading output" )
 f = open('/tmp/date.out')
 lineno = 1
 for line in f.readlines():
-    print "%d: %s" % ( lineno, line.strip() )
+    print( "%d: %s" % ( lineno, line.strip() ) )
     lineno += 1
 f.close()
 ```
@@ -445,7 +445,8 @@ mindlessly marching onward and slowing down your EC2 instance.
 (Note: Python strings may be delimited using either single or double
 quotes. The example above uses double quotes in print statements and
 single quotes for function arguments, but you can do whatever you like.
-Python's print statement exists for convenience and possibly to help
+Python 2's `print` statement [and Python 3's `print()` function] exists
+for convenience and possibly to help
 BASIC programmers feel more at home.)
 
 Having a shell process at your disposal makes it easy to perform other
@@ -469,7 +470,8 @@ have a separate pid!) Note also that each of these commands executed in
 the foreground (no `&`) rather than the background (`&`) since we want
 to get the output.
 
-[Editorial: UNIX's (and `bash`'s) abbreviations and special characters (`$`, `!`, `&`) date back to the days of blazingly fast 300 bit per second "networks" and
+[Editorial: UNIX's (and `bash`'s) abbreviations and special characters 
+(`$`, `!`, `&`) date back to the days of blazingly fast 300 bit per second "networks" and
 Teletype™ terminals that printed on paper as you typed. Linux stuck with
 them for compatibility and because humans still type slowly. `bash`
 sometimes provides more verbose equivalents, if you wish to use them.]
@@ -502,7 +504,7 @@ def monitorTest( N=3, seconds=3 ):
     net = Mininet( topo )
     net.start()
     hosts = net.hosts
-    print "Starting test..."
+    print( "Starting test..." )
     server = hosts[ 0 ]
     outfiles, errfiles = {}, {}
     for h in hosts:
@@ -516,10 +518,10 @@ def monitorTest( N=3, seconds=3 ):
                    '>', outfiles[ h ],
                    '2>', errfiles[ h ],
                    '&' )
-    print "Monitoring output for", seconds, "seconds"
+    print( "Monitoring output for", seconds, "seconds" )
     for h, line in monitorFiles( outfiles, seconds, timeoutms=500 ):
         if h:
-            print '%s: %s' % ( h.name, line )
+            print( '%s: %s' % ( h.name, line ) )
     for h in hosts:
         h.cmd('kill %ping')
     net.stop()
@@ -559,16 +561,16 @@ def pmonitorTest( N=3, seconds=10 ):
     net = Mininet( topo )
     net.start()
     hosts = net.hosts
-    print "Starting test..."
+    print( "Starting test..." )
     server = hosts[ 0 ]
     popens = {}
     for h in hosts:
         popens[ h ] = h.popen('ping', server.IP() )
-        print "Monitoring output for", seconds, "seconds"
+        print( "Monitoring output for", seconds, "seconds" )
         endTime = time() + seconds
         for h, line in pmonitor( popens, timeoutms=500 ):
             if h:
-                print '%s: %s' % ( h.name, line ),
+                print( '%s: %s' % ( h.name, line ), )
                 if time() >= endTime:
                     for p in popens.values():
                         p.send_signal( SIGINT )
@@ -630,7 +632,7 @@ configuration:
 For example:
 
 ```python
-    print "Host", h1.name, "has IP address", h1.IP(), "and MAC address", h1.MAC()
+    print( "Host", h1.name, "has IP address", h1.IP(), "and MAC address", h1.MAC() )
 ```
 
 In each case, if you do not provide a specific interface (e.g. `h1-eth0`
@@ -816,7 +818,7 @@ h1.setIP( '10.1/8' )
 h2.setIP( '10.2/8' )                                                                                                  
 c0.start()                                                                                                            
 s1.start( [ c0 ] )                                                                                                    
-print h1.cmd( 'ping -c1', h2.IP() )                                                                                   
+print( h1.cmd( 'ping -c1', h2.IP() ) )
 s1.stop()                                                                                                             
 c0.stop() 
 ```
@@ -824,17 +826,17 @@ c0.stop()
 #### Mid-level API: Network object
 
 ```python
-net = Mininet()                                                                                                       
-h1 = net.addHost( 'h1' )                                                                                              
-h2 = net.addHost( 'h2' )                                                                                              
+net = Mininet()
+h1 = net.addHost( 'h1' )
+h2 = net.addHost( 'h2' )
 s1 = net.addSwitch( 's1' )
-c0 = net.addController( 'c0' )                                                                                          
-net.addLink( h1, s1 )                                                                                                 
-net.addLink( h2, s1 )                                                                                                 
+c0 = net.addController( 'c0' )
+net.addLink( h1, s1 )
+net.addLink( h2, s1 )
 net.start()
-print h1.cmd( 'ping -c1', h2.IP() )                                                                                   
-CLI( net )                                                                                                            
-net.stop()  
+print( h1.cmd( 'ping -c1', h2.IP() ) )
+CLI( net )
+net.stop()
 ```
 
 #### High-level API: Topology templates
