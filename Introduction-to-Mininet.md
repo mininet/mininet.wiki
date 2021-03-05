@@ -245,7 +245,38 @@ level; 'info' is recommended as it provides useful information.
 
 Additional example code may be found in [`mininet/examples`](https://github.com/mininet/mininet/tree/master/examples).
 
-**Note for earlier Mininet Versions**
+### The `Mininet()` Network Constructor
+
+`Mininet()` is the *constructor* for the Mininet object. It takes a number of configuration parameters, notably:
+
+- `topo`: a topology *object* (not a constructor or template - the actual object!)
+- `host`: a constructor used to create `Host` elements in the topology
+- `switch`: a constructor used to create `Switch` elements in the topology
+- `controller`: a constructor used to create `Controller` elements in the topology
+- `link`: a constructor used to create `Link`s in the topology
+
+Note that since `host`, `switch`, `controller`, and `link` are *constructors*, they should not be called directly.
+
+For example, this is wrong:
+
+```python
+net = Mininet( topo=SingleSwitchTopo(), link=TCLink(delay='30ms', bw=100) ... )
+                                                   ^ ERROR
+```
+
+However, constructors may be specialized using `functools.partial`:
+
+```python
+from functools import partial
+
+net = Mininet( topo=SingleSwitchTopo(), link=partial(TCLink,delay='30ms', bw=100) ... )
+```
+
+You can also create your own constructor functions or subclasses. Remember that the
+constructor functions will be called for each of the network elements in the topology.
+
+
+**Topology note for earlier Mininet Versions (1.0 and 2.0) only**
 The topology API has changed slightly across different versions of Mininet. In 1.0, methods such as `addSwitch` and `addHost` were called `add_switch` and `add_host`. Additionally, in both 1.0 and 2.0, the preferred method to override was `__init__` rather than `build`:
 
 ```python
