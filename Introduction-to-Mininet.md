@@ -462,7 +462,7 @@ from time import sleep
 print( "Starting test..." )
 h1.cmd('while true; do date; sleep 1; done > /tmp/date.out &')
 sleep(10)
-print( "Stopping test" (
+print( "Stopping test" )
 h1.cmd('kill %while')
 print( "Reading output" )
 f = open('/tmp/date.out')
