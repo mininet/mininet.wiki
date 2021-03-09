@@ -120,7 +120,7 @@ pull requests to enable all of the tests to pass on Fedora and other distributio
       $ sudo apt autoremove  # get rid of things that depend on library, including wireshark
       $ sudo apt install wireshark  # reinstall wireshark
 
-* `mnexec -v` for Mininet 2.3.0 does not work and prints a blank line
+* `mnexec -v` for Mininet 2.3.0 does not work and prints a blank line rather than the correct version number
 
 * Debian packaging in the Mininet github repo is not up to date but may be updated in the future.
 
