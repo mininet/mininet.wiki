@@ -20,7 +20,7 @@ Before you send a question to `mininet-discuss`, make sure your question isn't a
 * [Why can't I get **X11 forwarding** to work? I get `cannot open display:` or `$DISPLAY not set`, and `wireshark` doesn't work! `xterm` doesn't work either!](#x11-forwarding)
 * [X11 forwarding is too hard! Can't I just **run a GUI in my VM** console window?](#vm-console-gui)
 * [Can I run a **GUI/X11 application** within a Mininet host?](#vm-gui-mininethost)
-* [How can I do a **install Mininet natively** on my Linux machine?](#native-install)
+* [How can I **install Mininet natively** on my Linux machine?](#native-install)
 * [How can I **uninstall Mininet**?](#uninstall)
 * [Help! I **can't boot my VM in VirtualBox in Windows**! Do I need a 32-bit VM?](#virtualbox-error)
 * [Help! The **VM console screen is blank**!](#blank-screen)
