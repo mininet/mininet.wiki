@@ -281,19 +281,16 @@ If you installed Mininet using `apt-get install mininet`, you can uninstall it u
 
     apt-get remove mininet
 
-If you installed from source, there isn’t currently an automatic way to uninstall it completely.
+If you installed from source, there isn’t currently an automatic way to uninstall it completely,
+but you can remove the Python packages.
 
-For Mininet 2.3.0, you can use
-
-    sudo python -m pip uninstall mininet
-
-Note you should use the appropriate `python` that was used to install Mininet.
 
 (If someone would like to add reliable, verified uninstall target and/or `install.sh` option, we’d welcome a pull request!)
 
 In the mean time, you might try something like:
 
-    sudo pip uninstall mininet
+    sudo pip uninstall mininet   # remove Python 2 Mininet, e.g. from Mininet 2.2 VM or older Ubuntu
+    sudo python3 -m pip uninstall mininet   # Remove Mininet packages for a particular python version
     sudo rm `which mn`
     sudo rm `which mnexec`
     sudo rm /usr/share/man/man1/mn.1*
