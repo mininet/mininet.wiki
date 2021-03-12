@@ -293,8 +293,8 @@ In the mean time, you might try something like:
     sudo python3 -m pip uninstall mininet   # Remove Mininet packages for a particular python version
     sudo rm `which mn`
     sudo rm `which mnexec`
-    sudo rm /usr/share/man/man1/mn.1*
-    sudo rm /usr/share/man/man1/mnexec.1*
+    sudo rm -i /usr/share/man/man1/mn.1*       # -i for paranoia
+    sudo rm -i /usr/share/man/man1/mnexec.1*   # -i for paranoia
 
 lather/rinse/repeat if you have multiple Mininet packages installed.
 
