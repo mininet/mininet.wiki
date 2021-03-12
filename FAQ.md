@@ -92,7 +92,7 @@ The best way to get started with Mininet is to install our ready-to-run virtual 
 
 ### What is the login/password for the Mininet VM?
 
-As of Mininet 2.0.0 and newer, it is currently:
+For Mininet 2.0.0 and newer, it is:
 
     mininet-vm login: mininet
     Password: mininet
