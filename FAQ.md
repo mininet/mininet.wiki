@@ -22,7 +22,8 @@ Before you send a question to `mininet-discuss`, make sure your question isn't a
 * [Can I run a **GUI/X11 application** within a Mininet host?](#vm-gui-mininethost)
 * [How can I **install Mininet natively** on my Linux machine?](#native-install)
 * [How can I install Mininet for a specific **Python version**, or in a Python `virtualenv`?](#python-version)
-* [How can I **uninstall Mininet**?](#uninstall)
+* [How can I **upgrade an existing installation** of Mininet?](#upgrade)
+* [How can I **uninstall Mininet**?](#uninstalll)
 * [Help! I **can't boot my VM in VirtualBox in Windows**! Do I need a 32-bit VM?](#virtualbox-error)
 * [Help! The **VM console screen is blank**!](#blank-screen)
 * [Help! I **can't import the `.ovf`** into VirtualBox/VMware/etc.!](#virtualbox-import)
@@ -271,6 +272,13 @@ To install Mininet from source for a specific version of Python, you can use
     PYTHON=/path/to/python install.sh -n
 
 where `/path/to/python` is the path to your `python` executable.
+
+***
+<a name="upgrade"/>
+
+### How can I **upgrade an existing installation** of Mininet
+
+Follow the [instructions](http://mininet.org/download/#option-4-upgrading-an-existing-mininet-installation).
 
 ***
 <a name="uninstall"/>
