@@ -94,7 +94,7 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
 
 * `install.sh -3f` currently fails on Ubuntu 20 due to the https://github.com/CPqD/ofsoftswitch13 build being broken. Hopefully this can be resolved in the upstream project.
 
-* `net.waitConnected()` currently hangs with `ofsoftswitch13` due to `dpctl` not working as expected. As a workaround, please specify a timeout (e.g. `--twait 5`.)
+* `net.waitConnected()` currently hangs with `ofsoftswitch13` due to `dpctl` not working as expected. As a workaround, please specify a timeout (e.g. `--twait 5`).
 
 * Some tests dump their output to `stdout`; this was changed to help diagnose some test failures seen running on GitHub Actions CI but not when run locally.
 
