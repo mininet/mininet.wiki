@@ -122,6 +122,7 @@ pull requests to enable all of the tests to pass on Fedora and other distributio
 
 * `mnexec -v` for Mininet 2.3.0 prints a blank line rather than the correct version number [#1052](../issues/1052)
 
+* MiniEdit might not save or load topologies properly when running under Python 3, and may have other issues [#1049](../issues/1049)
 * Debian packaging in the Mininet github repo is not up to date but may be updated in the future.
 
 ### Acknowledgments
