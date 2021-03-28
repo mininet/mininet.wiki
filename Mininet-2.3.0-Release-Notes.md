@@ -81,7 +81,7 @@ Mininet 2.3.0 brings **Python 3** support to Mininet!
 
 * Note that Mininet in general runs as `root` (at least until we change it to use more granular capabilities) so for safety we recommend running it in a virtual (or other) machine that you don't mind destroying accidentally. If you run it in your main OS, you should be careful to avoid running unexpected or undesired code with `root` privileges. Note that VM execution isn't 100% secure; virtual drivers often contain bugs that can enable VM escape or privilege escalation.
 
-* Official Mininet 2.3.0 VMs do not include SSH keys; instead they are regenerated in `/etc/rc.local`. **Please avoid creating, duplicating or distributing Mininet (or other) VM images with identical SSH keys** (as some people have done for courses, tutorials, etc.) since using identical, publicly visible SSH keys compromises SSH privacy and also allows the VM image to be impersonated or MITMed.
+* Official Mininet 2.3.0 VMs do not include any SSH (server or client) keys; instead they are regenerated in `/etc/rc.local`. **Please avoid creating, duplicating or distributing Mininet (or other) VM images that include SSH server server or client keys** (as some people have done for courses, tutorials, etc.) since using identical, publicly visible SSH keys compromises SSH privacy and also allows the VM image to be impersonated or MITMed.
 
 * An unofficial `pypi` repo has been created by third parties; we do not currently recommend its use because:
 
