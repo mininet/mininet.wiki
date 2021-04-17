@@ -2,7 +2,7 @@
 
 ### Course Projects
 
-The following programming assignments are based on the ones we use in Stanford CS144 'An Introduction to Computer Networks'. Mininet is used to emulate the network topology in these assignments.
+The following programming assignments are based on the ones we use(d) in Stanford CS144 'An Introduction to Computer Networks'. Mininet is used to emulate the network topology in these assignments.
 
 * [[Simple Router]] - Implementing a simple IP router
 * [[Network Address Translator (NAT)]] - Implementing a simple Network Address Translator
@@ -26,6 +26,6 @@ As a project in Stanford's CS244 - 'Advanced Topics in Networking' students recr
 
 If you have developed assignments using Mininet, please feel free to add to this page.
 
-### Tutorial at SIGCOMM 2014
+### Tutorial at SIGCOMM
 
 [[SIGCOMM 2014 Tutorial: Teaching Computer Networking with Mininet]]
