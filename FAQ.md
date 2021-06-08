@@ -85,7 +85,7 @@ Before you send a question to `mininet-discuss`, make sure your question isn't a
 
 Quick answer: Follow the steps on our [[Documentation]] page!
 
-The best way to get started with Mininet is to install our ready-to-run virtual machine image as per our [Download](http://mininet.github.io/download) instructions, then go through the [Walkthrough](http://mininet.github.io/walkthrough), and then continue with the other steps on our [[Documentation]] page. You may find the [[Introduction to Mininet]] and the [[OpenFlow tutorial | https://github.com/mininet/openflow-tutorial/wiki]] to be particularly useful in helping you to understand and use Mininet and OpenFlow/Software-Defined Networking, respectively.
+The best way to get started with Mininet is to install our ready-to-run virtual machine image as per our [Download](http://mininet.org/download) instructions, then go through the [Walkthrough](http://mininet.org/walkthrough), and then continue with the other steps on our [[Documentation]] page. You may find the [[Introduction to Mininet]] and the [[OpenFlow tutorial | https://github.com/mininet/openflow-tutorial/wiki]] to be particularly useful in helping you to understand and use Mininet and OpenFlow/Software-Defined Networking, respectively.
 
 ***
 <a name="password"/>
