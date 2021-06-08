@@ -85,7 +85,7 @@ Before you send a question to `mininet-discuss`, make sure your question isn't a
 
 Quick answer: Follow the steps on our [[Documentation]] page!
 
-The best way to get started with Mininet is to install our ready-to-run virtual machine image as per our [Download](http://mininet.github.com/download) instructions, then go through the [Walkthrough](http://mininet.github.com/walkthrough), and then continue with the other steps on our [[Documentation]] page. You may find the [[Introduction to Mininet]] and the [[OpenFlow tutorial | https://github.com/mininet/openflow-tutorial/wiki]] to be particularly useful in helping you to understand and use Mininet and OpenFlow/Software-Defined Networking, respectively.
+The best way to get started with Mininet is to install our ready-to-run virtual machine image as per our [Download](http://mininet.github.io/download) instructions, then go through the [Walkthrough](http://mininet.github.io/walkthrough), and then continue with the other steps on our [[Documentation]] page. You may find the [[Introduction to Mininet]] and the [[OpenFlow tutorial | https://github.com/mininet/openflow-tutorial/wiki]] to be particularly useful in helping you to understand and use Mininet and OpenFlow/Software-Defined Networking, respectively.
 
 ***
 <a name="password"/>
@@ -260,7 +260,7 @@ If you are incredibly lazy, please at least look at the [[Sample Workflow | http
 
 ### How can I **install Mininet natively** on my Linux machine?
 
-Instructions for native installation can be found at <http://mininet.github.com/download> and in [`INSTALL`](https://github.com/mininet/mininet/tree/master/INSTALL).
+Instructions for native installation can be found at <http://mininet.github.io/download> and in [`INSTALL`](https://github.com/mininet/mininet/tree/master/INSTALL).
 
 ***
 <a name="python-version"/>
