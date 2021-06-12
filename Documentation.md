@@ -3,9 +3,9 @@
 The Mininet documentation contains a wealth of helpful information including how to use Mininet, how to use Mininet's Python API, Frequently Asked Questions, and much more. Most of the questions we receive on the mailing list have already been answered in the documentation and FAQ, so please consult it, and please feel free to improve the FAQ and wiki!
 
 #### Getting Started With Mininet: The Basics
-1. [Download](http://mininet.github.com/download) Download and run Mininet - in a Virtual Machine (VM) or natively
-2. [VM Setup Notes](http://mininet.github.com/vm-setup-notes) Configure your Mininet VM after you've downloaded it
-3. [Walkthrough](http://mininet.github.com/walkthrough) Start up and run Mininet
+1. [Download](http://mininet.github.io/download) Download and run Mininet - in a Virtual Machine (VM) or natively
+2. [VM Setup Notes](http://mininet.github.io/vm-setup-notes) Configure your Mininet VM after you've downloaded it
+3. [Walkthrough](http://mininet.github.io/walkthrough) Start up and run Mininet
 4. **[[Introduction to Mininet]]** Learn to use Mininet's Python API. Essential reading.
 5. [OpenFlow Tutorial](https://github.com/mininet/openflow-tutorial/wiki) Use Mininet to learn about OpenFlow and SDN
 
@@ -17,7 +17,7 @@ The Mininet documentation contains a wealth of helpful information including how
 
 #### Essential Mininet References
 * **[[Introduction to Mininet]]**
-* **[Mininet Python API Reference](http://mininet.github.com/api/hierarchy.html)**
+* **[Mininet Python API Reference](http://mininet.github.io/api/hierarchy.html)**
 * [Viewing/Generating the Mininet API Reference](Mininet-API-Documentation) (it's very easy!)
 * **[[Publications]]** Informative Mininet papers, technical reports and presentations
 * **[[FAQ]]** Please read and add to the **[[Frequently Asked Questions | FAQ]]** (and their Answers)
