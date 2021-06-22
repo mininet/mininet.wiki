@@ -126,6 +126,12 @@ pull requests to enable all of the tests to pass on Fedora and other distributio
 
 * Debian packaging in the Mininet github repo is not up to date but may be updated in the future.
 
+* By default, `Ryu` uses fairly verbose and slow logging. Unfortunately it is hard to turn this off since
+  the `cargs` parameter is expected to contain `%d` and a `TypeError` will be raised otherwise. As a workaround
+  in 2.3.0 you can may be able to use `--user-flags`:
+
+      sudo mn --controller ryu,cargs='ryu.app.simple_switch --default-log-level=30 --user-flags=%d' -w ...
+
 ### Acknowledgments
 
 Thanks to Tomasz Buchert and Santiago Ruano Rincón for packaging and release support in Debian 11 Bullseye!
