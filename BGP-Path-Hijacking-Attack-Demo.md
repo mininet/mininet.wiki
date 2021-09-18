@@ -29,6 +29,7 @@ We will create the following network topology shown in the figure below.  There 
 # Demo Instructions
 ## Step 1
 1. Ensure you have downloaded the Mininet VM installation from http://www.scs.stanford.edu/~jvimal/mininet-sigcomm14/mininet-tutorial-vm-64bit.zip.  Note: The tutorial is known to not work with recent versions of Mininet.  Until we fix the issue and update this Wiki entry, please use the VM from the above URL.  The username/password is mininet/mininet.
+Spwpun have modified the demo code so that it can run on the mininet 2.3.0, maybe you could check it in my [repo](https://github.com/spwpun/BGP_Path_Hijack).
 2. `git clone git@bitbucket.org:jvimal/bgp.git`.
 3. `cd bgp`
 4. Start the bgp experiment and wait for the Mininet prompt by running the python command as shown below:
