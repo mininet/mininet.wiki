@@ -170,23 +170,26 @@ First, log in to the VM in its console window (i.e. type directly into the VM wi
 
 Then, install the desktop environment of your choice.
      
-    sudo apt-get install xinit <environment>
+    sudo apt-get install xinit x11-xserver-utils <environment>
 
 where `<environment>` is your GUI environment of choice. Some options:
 
-* `lxde`: a reasonably compact and and fast desktop environment
-* `flwm`: a smaller but more primitive desktop environment
-* `ubuntu-desktop`: the full, heavyweight Ubuntu Unity desktop environment
+* `flwm lxterminal`: compact and very basic (some would say primitive) window environment, along
+  with the `lxterminal` terminal emulator
+* `lxde`: a reasonably compact and and efficient desktop environment
+* `ubuntu-desktop`: the full, heavyweight, and slow Ubuntu Unity desktop environment
 
-Then, you can start X11 in the VM console window using
+If you installed `lxde` or `ubuntu-desktop`, reboot to start the graphical login manager.
 
-    startx
+If you installed `flwm`, you can start the windowing environment from the command line:
+
+    startx flwm
 
 If you are running VirtualBox, you will want to install the VirtualBox Guest Additions using
 
-    sudo apt-get install virtualbox-guest-dkms
+    sudo apt-get install virtualbox-guest-x11
 
-Reboot the VM, log in and run `startx`, and you should be able to resize the VM console window and desktop.
+You may need to reboot the VM and/or restart the GUI environment.
 
 ***
 <a name="vm-gui-mininethost"/>
