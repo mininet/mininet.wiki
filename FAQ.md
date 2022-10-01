@@ -1116,7 +1116,7 @@ You may also wish to consult an introductory networking textbook such as *Comput
 
 ### How do I use (some Linux command)?
 
-There is a wide variety of very useful information available for free on the internet. Try searching for "Linux tutorial" or "Ubuntu tutorial" in Google or your search engine of choice.
+There is a wide variety of very useful information available for free on the internet. Try searching for "Linux tutorial" or "Ubuntu tutorial" in Google or your search engine of choice. 
 
 Additionally, nearly every Unix system since the beginning of time (12/31/1969, according to Unix) includes online documentation which can be accessed using the `man` command. For example, to find out about the `ls` command, you can type
 
