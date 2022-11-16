@@ -5,6 +5,7 @@
 * [[Overview | http://mininet.org/overview]]
 ---
 
+* [[Introduction to Mininet]]
 * [[Download | http://mininet.org/download]]
 * [[Documentation]]
 * [[Papers | Publications]]
